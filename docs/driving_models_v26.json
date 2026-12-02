@@ -2236,6 +2236,32 @@
           }
         }
       ]
+    },
+    {
+      "short_name": "CHRONOS",
+      "display_name": "Chronos (December 02, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "89881bd50b7501f90ebb5b9626b9b1271ed05b3b",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 86,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-02T16:21:55Z",
+      "overrides": { "folder": "Custom sunnypilot Models", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_chronos_december_02_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Chronos%20%28December%2002%2C%202026%29-918/driving_chronos_december_02_2026_tinygrad.pkl",
+              "sha256": "e310cf5e662afdafea979779e4e03d7fe87c1a0c4b0f748e1512cdaded0ccc34"
+            }
+          }
+        }
+      ]
     }
   ]
 }
