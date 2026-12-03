@@ -1989,7 +1989,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-12-02T16:21:55Z",
-      "overrides": { "folder": "Custom sunnypilot Models", "lat": ".0", "long": ".3" },
+      "overrides": { "folder": "sunnypilot Models", "lat": ".0", "long": ".3" },
       "models": [
         {
           "type": "chunked",
