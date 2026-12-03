@@ -2002,6 +2002,32 @@
           }
         }
       ]
+    },
+    {
+      "short_name": "TESTRLWE",
+      "display_name": "test-rlweighting-experiment (December 02, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "cc2fd49db586d9d01ef97d90a0fb98cbe11f92c2",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 77,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-03T23:48:27Z",
+      "overrides": { "folder": "test", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_test_rlweighting_experiment_december_02_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-test-rlweighting-experiment%20%28December%2002%2C%202026%29-920/driving_test_rlweighting_experiment_december_02_2026_tinygrad.pkl",
+              "sha256": "c0637eb4af4647f596c65e0c7685607c716785eabb02d787cdd0641975ac4c89"
+            }
+          }
+        }
+      ]
     }
   ]
 }
