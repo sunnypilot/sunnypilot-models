@@ -650,6 +650,32 @@
           }
         }
       ]
+    },
+    {
+      "short_name": "WM",
+      "display_name": "Warthog Model (December 02, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "8c01fe6b1f05305c05a6bdb9f5f058d642d5d72e",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 25,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-05T20:30:35Z",
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_warthog_model_december_02_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Warthog%20Model%20%28December%2002%2C%202026%29-921/driving_warthog_model_december_02_2026_tinygrad.pkl",
+              "sha256": "0960bdbddbe0de134de7dbdd92bff060ff1b27f91cf244bbbe06b562ab41fe70"
+            }
+          }
+        }
+      ]
     }
   ]
 }
