@@ -676,32 +676,6 @@
           }
         }
       ]
-    },
-    {
-      "short_name": "BCM",
-      "display_name": "Behavior Conditioning Model (December 08, 2026)",
-      "is_20hz": true,
-      "is_big": true,
-      "ref": "cb734f8b17dc5747c104f8de6d675223785e4aef",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 26,
-      "minimum_selector_version": "13",
-      "generation": "12",
-      "build_time": "2026-12-09T00:19:30Z",
-      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
-      "models": [
-        {
-          "type": "chunked",
-          "artifact": {
-            "file_name": "driving_behavior_conditioning_model_december_08_2026_tinygrad.pkl",
-            "download_uri": {
-              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Behavior%20Conditioning%20Model%20%28December%2008%2C%202026%29-922/driving_behavior_conditioning_model_december_08_2026_tinygrad.pkl",
-              "sha256": "0ee511a7f230d5055e0ad0a4861a3c38f9d421a73721618f1fbb4dc50a04ae97"
-            }
-          }
-        }
-      ]
     }
   ]
 }
