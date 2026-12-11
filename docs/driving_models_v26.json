@@ -2054,6 +2054,32 @@
           }
         }
       ]
+    },
+    {
+      "short_name": "BK",
+      "display_name": "Baby Kronos  (December 10, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "b9441cfab4b209d7d3da6cb60671573626c865c7",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 79,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-11T16:05:36Z",
+      "overrides": { "folder": "Tests", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_baby_kronos_december_10_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Baby%20Kronos%20%20%28December%2010%2C%202026%29-931/driving_baby_kronos_december_10_2026_tinygrad.pkl",
+              "sha256": "f7ff9833f9338509aa0ae3d1ced41c71da58bbe65f0a92cc3b0993439409cbfe"
+            }
+          }
+        }
+      ]
     }
   ]
 }
