@@ -2028,6 +2028,32 @@
           }
         }
       ]
+    },
+    {
+      "short_name": "PE",
+      "display_name": "Pace experiment (December 10, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "2e69500dbe617be783532ac610fd6d489d9af45c",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 78,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-11T01:59:22Z",
+      "overrides": { "folder": "Tests", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_pace_experiment_december_10_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Pace%20experiment%20%28December%2010%2C%202026%29-930/driving_pace_experiment_december_10_2026_tinygrad.pkl",
+              "sha256": "855bb926ee72721b98eceaba82526aac2997273510294bca09fa1e75ed125802"
+            }
+          }
+        }
+      ]
     }
   ]
 }
