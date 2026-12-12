@@ -2106,6 +2106,32 @@
           }
         }
       ]
+    },
+    {
+      "short_name": "MKM",
+      "display_name": "Medium Kronos Milkshake (December 12, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "65d836c255a5de370c2527f02549cc3f3532d5b9",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 81,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-12T17:53:06Z",
+      "overrides": { "folder": "Tests", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_medium_kronos_milkshake_december_12_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Medium%20Kronos%20Milkshake%20%28December%2012%2C%202026%29-933/driving_medium_kronos_milkshake_december_12_2026_tinygrad.pkl",
+              "sha256": "70a63f81d53f9a1acb17e15ac1d6f8fcac14f45b01d68ea9355b0b75b454dbee"
+            }
+          }
+        }
+      ]
     }
   ]
 }
