@@ -2184,6 +2184,32 @@
           }
         }
       ]
+    },
+    {
+      "short_name": "LK",
+      "display_name": "Large Kronos (December 15, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "8d93b52507f238c12a6e23bf35001a134b7e8fd4",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 84,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-16T03:28:39Z",
+      "overrides": { "folder": "Full frame Tests", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_large_kronos_december_15_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Large%20Kronos%20%28December%2015%2C%202026%29-937/driving_large_kronos_december_15_2026_tinygrad.pkl",
+              "sha256": "ef2756f713f5202484784b0d004b3c56892d00aaee31ac8cbe0b2c9f3097d941"
+            }
+          }
+        }
+      ]
     }
   ]
 }
