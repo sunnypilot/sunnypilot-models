@@ -2184,6 +2184,32 @@
           }
         }
       ]
+    },
+    {
+      "short_name": "ALK",
+      "display_name": "Alpha large Kronos (December 15, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "23606ba666861a5a4f5b3e2a97e4c9b7ed57d0ae",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 84,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-16T17:24:02Z",
+      "overrides": { "folder": "Full frame tests", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_alpha_large_kronos_december_15_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Alpha%20large%20Kronos%20%28December%2015%2C%202026%29-938/driving_alpha_large_kronos_december_15_2026_tinygrad.pkl",
+              "sha256": "38c5d05c07774dcc04872a44dc1bb42285ac70a77c67925c4f45382791a0de69"
+            }
+          }
+        }
+      ]
     }
   ]
 }
