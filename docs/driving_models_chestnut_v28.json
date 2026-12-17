@@ -754,6 +754,32 @@
           }
         }
       ]
+    },
+    {
+      "short_name": "IMV1.2",
+      "display_name": "Impala Model v1.2 (December 16, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "d26b88a9f5e5634db05c3dc289284d67132e2e0a",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 29,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-17T04:07:15Z",
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_impala_model_v1_2_december_16_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Impala%20Model%20v1.2%20%28December%2016%2C%202026%29-939/driving_impala_model_v1_2_december_16_2026_tinygrad.pkl",
+              "sha256": "d0b937a882c2a5f544d9045c3b25c0c2d4bbe3c712848bcc9dc62137ef5b4b96"
+            }
+          }
+        }
+      ]
     }
   ]
 }
