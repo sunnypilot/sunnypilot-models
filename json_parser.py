@@ -84,6 +84,7 @@ def main():
   if args.tinygrad_ref is not None:
     driving_models_json["tinygrad_ref"] = args.tinygrad_ref
 
+  is_mixed_json = "driving_models_nv_" in os.path.basename(args.json_path)
   for meta_path in find_metadata_files(args.recompiled_dir):
     with open(meta_path, "r", encoding="utf-8") as f:
       data = json.load(f)
@@ -97,18 +98,18 @@ def main():
     if is_big_model is None:
       is_big_model = any("big" in m.get("artifact", {}).get("file_name", "").lower() for m in meta.get("models", []))
     is_big_json = "chestnut" in args.json_path.lower()
-    if is_big_model != is_big_json:
+    if not is_mixed_json and is_big_model != is_big_json:
       continue
 
     bundle = None
     for b in driving_models_json["bundles"]:
-      if b.get("ref") == ref:
+      if b.get("ref") == ref and b.get("is_big", False) == is_big_model:
         bundle = b
         break
 
     if not bundle:
       for b in driving_models_json["bundles"]:
-        if b.get("display_name") == display_name:
+        if b.get("display_name") == display_name and b.get("is_big", False) == is_big_model:
           bundle = b
           print(f"Updating bundle {display_name} with new ref: {bundle.get('ref')} -> {ref}")
           bundle["ref"] = ref
@@ -147,7 +148,7 @@ def main():
     bundle["build_time"] = meta.get("build_time", bundle.get("build_time"))
     if args.model_folder:
       bundle.setdefault("overrides", {})["folder"] = args.model_folder
-    allow_big_models = "chestnut" in args.json_path.lower()
+    allow_big_models = is_big_json or is_mixed_json
     update_bundle_models(bundle, meta["models"], folder, recompiled_dir_name, allow_big_models=allow_big_models)
 
   if args.set_min_version is not None:

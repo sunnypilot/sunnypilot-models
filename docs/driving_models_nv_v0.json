@@ -1,0 +1,2133 @@
+{
+  "tinygrad_ref": "5d186bdb43c2bcc6c56b6ececf427c34bada0de9",
+  "bundles": [
+    {
+      "short_name": "LAV2",
+      "display_name": "LAv2 (January 24, 2024)",
+      "is_20hz": false,
+      "is_big": false,
+      "ref": "f9d5fc7dd9b763356a1201d96c6953ed4562226e",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 0,
+      "minimum_selector_version": "21",
+      "generation": "4",
+      "build_time": "2026-10-13T06:59:15Z",
+      "overrides": {
+        "folder": "Legacy Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "CHV2",
+      "display_name": "Certified Herbalist v2 (February 19, 2024)",
+      "is_20hz": false,
+      "is_big": false,
+      "ref": "a4d53d378d4331dc7780e5e60845ea1731c48341",
+      "environment": "release",
+      "runner": "tinygrad",
+      "index": 1,
+      "minimum_selector_version": "21",
+      "generation": "3",
+      "overrides": {
+        "folder": "Legacy Models",
+        "lat": ".0",
+        "long": ".0"
+      },
+      "models": [],
+      "build_time": "2026-10-13T06:10:56Z"
+    },
+    {
+      "short_name": "RH",
+      "display_name": "Recertified Herbalist (March 01, 2024)",
+      "is_20hz": false,
+      "is_big": false,
+      "ref": "063623602c9a3cefe70d2c661b40ef7a15f73d43",
+      "environment": "release",
+      "runner": "tinygrad",
+      "index": 2,
+      "minimum_selector_version": "21",
+      "generation": "3",
+      "overrides": {
+        "folder": "Legacy Models",
+        "lat": ".0",
+        "long": ".0"
+      },
+      "models": [],
+      "build_time": "2026-10-13T07:33:28Z"
+    },
+    {
+      "short_name": "DA",
+      "display_name": "Duck Amigo (March 18, 2024)",
+      "is_20hz": false,
+      "is_big": false,
+      "ref": "5f3960a3a7689903a4da5e80b7e70cf0056acad3",
+      "environment": "release",
+      "runner": "tinygrad",
+      "index": 3,
+      "minimum_selector_version": "21",
+      "generation": "3",
+      "overrides": {
+        "folder": "Legacy Models",
+        "lat": ".0",
+        "long": ".0"
+      },
+      "models": [],
+      "build_time": "2026-10-13T10:06:18Z"
+    },
+    {
+      "short_name": "WD40",
+      "display_name": "WD40 (April 09, 2024)",
+      "is_20hz": false,
+      "is_big": false,
+      "ref": "9691393bde34efb8be6fccef497d6d17758c209c",
+      "environment": "release",
+      "runner": "tinygrad",
+      "index": 4,
+      "minimum_selector_version": "21",
+      "generation": "4",
+      "overrides": {
+        "folder": "Legacy Models",
+        "lat": ".0",
+        "long": ".0"
+      },
+      "models": [],
+      "build_time": "2026-10-13T11:01:34Z"
+    },
+    {
+      "short_name": "NDV2",
+      "display_name": "North Dakota v2 (April 29, 2024)",
+      "is_20hz": false,
+      "is_big": false,
+      "ref": "375978d40b976bf9e82ab74f267846a56b7656a6",
+      "environment": "release",
+      "runner": "tinygrad",
+      "index": 5,
+      "minimum_selector_version": "21",
+      "generation": "4",
+      "overrides": {
+        "folder": "Legacy Models",
+        "lat": ".0",
+        "long": ".0"
+      },
+      "models": [],
+      "build_time": "2026-10-13T09:39:40Z"
+    },
+    {
+      "short_name": "ND",
+      "display_name": "Notre Dame (July 01, 2024)",
+      "is_20hz": false,
+      "is_big": false,
+      "ref": "e0c89a36da8e6a06ab85c4e74c44f70dd910e1fe",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 6,
+      "minimum_selector_version": "21",
+      "generation": "5",
+      "overrides": {
+        "folder": "Legacy Models",
+        "lat": ".0",
+        "long": ".0"
+      },
+      "models": [],
+      "build_time": "2026-10-13T05:47:09Z"
+    },
+    {
+      "short_name": "FOF",
+      "display_name": "Filet o Fish (March 07, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "d807b5c476658dba7760d30949baa619074c4a4e",
+      "environment": "release",
+      "runner": "tinygrad",
+      "index": 7,
+      "minimum_selector_version": "21",
+      "generation": "10",
+      "build_time": "2026-10-13T07:38:07Z",
+      "overrides": {
+        "folder": "Release Models",
+        "lat": ".0",
+        "long": ".0"
+      },
+      "models": []
+    },
+    {
+      "short_name": "SPVM",
+      "display_name": "SP Vikander Model (May 03, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "d134fdd7d51ba84848866c0265e37508c38f9366",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 8,
+      "minimum_selector_version": "21",
+      "generation": "11",
+      "build_time": "2026-10-13T06:01:23Z",
+      "overrides": {
+        "folder": "Custom Merge Models",
+        "lat": ".2",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "TR7",
+      "display_name": "Tomb Raider 7 (May 07, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "0fb4aafa35896e831bd58a636a9a1bb4a1442743",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 9,
+      "minimum_selector_version": "21",
+      "generation": "11",
+      "build_time": "2026-10-13T09:29:08Z",
+      "overrides": {
+        "folder": "2025 Pre World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "SGO",
+      "display_name": "Secret Good Openpilot (May 16, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "80a636e4952633886c65973d3323e58ec87ed320",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 10,
+      "minimum_selector_version": "21",
+      "generation": "11",
+      "build_time": "2026-10-13T09:24:21Z",
+      "overrides": {
+        "folder": "2025 Pre World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "KD",
+      "display_name": "Kerrygold Driving (June 08, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "dc7a92ea630e4f6053082fc25eca83938927b91e",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 11,
+      "minimum_selector_version": "21",
+      "generation": "10",
+      "build_time": "2026-10-13T07:57:55Z",
+      "overrides": {
+        "folder": "2025 Pre World Models",
+        "lat": ".0",
+        "long": ".0"
+      },
+      "models": []
+    },
+    {
+      "short_name": "LCD",
+      "display_name": "Liquid Crystal Driving (June 21, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "b55af0de7fecdb4af073c01b77b04b8306a4e92d",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 12,
+      "minimum_selector_version": "21",
+      "generation": "10",
+      "build_time": "2026-10-13T06:15:33Z",
+      "overrides": {
+        "folder": "2025 Pre World Models",
+        "lat": ".0",
+        "long": ".0"
+      },
+      "models": []
+    },
+    {
+      "short_name": "VFOF",
+      "display_name": "Vegetarian Filet o Fish (June 21, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "c790d3f58ad32cf15f384e6018d942b2348f0c5b",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 13,
+      "minimum_selector_version": "21",
+      "generation": "10",
+      "build_time": "2026-10-13T08:22:26Z",
+      "overrides": {
+        "folder": "2025 Pre World Models",
+        "lat": ".0",
+        "long": ".0"
+      },
+      "models": []
+    },
+    {
+      "short_name": "TR13",
+      "display_name": "Tomb Raider 13 (June 27, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "eceeaabcebcf58716ae4a018930793d89c96777b",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 14,
+      "minimum_selector_version": "21",
+      "generation": "11",
+      "build_time": "2026-10-13T07:53:15Z",
+      "overrides": {
+        "folder": "2025 Pre World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "ATR",
+      "display_name": "Aggressive TR (June 28, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "d54a5888cf6165b30e4bdda514ab9057473cd7f8",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 15,
+      "minimum_selector_version": "21",
+      "generation": "11",
+      "build_time": "2026-10-13T15:20:05Z",
+      "overrides": {
+        "folder": "2025 Pre World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "TR14",
+      "display_name": "Tomb Raider 14 (June 30, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "194cdbcebf2d47011d2edbf39a4ae492aa1aa338",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 16,
+      "minimum_selector_version": "21",
+      "generation": "11",
+      "build_time": "2026-10-13T07:19:06Z",
+      "overrides": {
+        "folder": "2025 Pre World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "SPD",
+      "display_name": "Simple Plan Driving (July 07, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "f523f104eafc49dccb447aea4f7c3f666ef5626c",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 17,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T05:42:17Z",
+      "overrides": {
+        "folder": "2025 Pre World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "DTRV5",
+      "display_name": "Down to Ride v5 (July 08, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "5b405920ec9511e146432de08171d6f93295248b",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 18,
+      "minimum_selector_version": "21",
+      "generation": "11",
+      "build_time": "2026-10-13T07:23:53Z",
+      "overrides": {
+        "folder": "2025 Pre World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "TR15",
+      "display_name": "Tomb Raider 15 (July 11, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "ed38ca8cc998f0a2b47cde29da11b782e4551e8b",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 19,
+      "minimum_selector_version": "21",
+      "generation": "11",
+      "build_time": "2026-10-13T06:35:39Z",
+      "overrides": {
+        "folder": "2025 Pre World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "LTR14",
+      "display_name": "Le Tomb Raider 14 (July 14, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "c2fa07b82c2e09964e4b6dccb3e4465a2e4ad138",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 20,
+      "minimum_selector_version": "21",
+      "generation": "11",
+      "build_time": "2026-10-13T07:08:37Z",
+      "overrides": {
+        "folder": "2025 Pre World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "TR16",
+      "display_name": "Tomb Raider 16 (July 21, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "e4b6a2736580dc427473bcf8a6e3b08eb352edd4",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 21,
+      "minimum_selector_version": "21",
+      "generation": "11",
+      "build_time": "2026-10-13T08:31:52Z",
+      "overrides": {
+        "folder": "2025 Pre World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "SL2",
+      "display_name": "Space Lab 2 (July 26, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "d3a0378ae601f61307a53d1173c251ee36c56317",
+      "environment": "release",
+      "runner": "tinygrad",
+      "index": 22,
+      "minimum_selector_version": "21",
+      "generation": "11",
+      "build_time": "2026-10-13T07:47:28Z",
+      "overrides": {
+        "folder": "Release Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "SL3",
+      "display_name": "Space Lab 3 (August 08, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "659898d553eb68c981036811e1b92f6557d4e494",
+      "environment": "master",
+      "runner": "tinygrad",
+      "index": 23,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T05:51:56Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "DTRV6",
+      "display_name": "Down to Ride v6 (August 12, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "a6cf39c07a67dbc346af03010093fe4788c402d0",
+      "environment": "master",
+      "runner": "tinygrad",
+      "index": 24,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T09:33:51Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "UVDTRM",
+      "display_name": "UV + DTR Model (August 13, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "079d0461604632719e73dc5b6a5eb9897c624da2",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 25,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T08:17:46Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "SPM",
+      "display_name": "Steam Powered Model (August 16, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "f1b8f510b2c554191ca15cebe35f2c5b304cf23c",
+      "environment": "master",
+      "runner": "tinygrad",
+      "index": 26,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T07:03:53Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "GMV3",
+      "display_name": "gWM Model v3 (August 22, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "93b26a91a62b69b809162ad2bf65e36be2158dc1",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 27,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T07:42:42Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "FM",
+      "display_name": "Firehose Model (August 31, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "b74f5189a74446015c0cf78a4a9f0134a347ae3b",
+      "environment": "master",
+      "runner": "tinygrad",
+      "index": 28,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T11:07:12Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "FBW",
+      "display_name": "Fly By Wire (September 04, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "c4488e3411285f6fc3d008bca885e05731fd75c2",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 29,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T09:00:04Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "NM",
+      "display_name": "Nevada Model (September 07, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "3193eac5e385aa010694a8ac192ff38ffe000193",
+      "environment": "master",
+      "runner": "tinygrad",
+      "index": 30,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T09:54:38Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "GWMV5",
+      "display_name": "gWM v5 (September 09, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "e3ee440f7d5ac12c50db6381e292a55a69b745a7",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 31,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T11:18:30Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "GWMV6",
+      "display_name": "gWM v6 (September 20, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "91a1cea814f76d605d5b15de9634a3c8f79df509",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 32,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T06:20:18Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "GWMV8",
+      "display_name": "gWM v8 (September 28, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "96e7b310b164b55fb73abdd505b66fb36630718e",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 33,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T09:18:35Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "TCPM",
+      "display_name": "The Cool Peoples Model (October 03, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "5306f07d05a4f84a632ce908ec5ce34993e73693",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 34,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T08:07:22Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "NNM",
+      "display_name": "North Nevada Model (October 07, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "74d156ee827863aa02567228a4a48931e604a41c",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 35,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T09:13:57Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "NNMV2",
+      "display_name": "North Nevada Model V2 (October 08, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "83b81b83cdf76a577946a1567f4644e1a018443c",
+      "environment": "release",
+      "runner": "tinygrad",
+      "index": 36,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T08:12:00Z",
+      "overrides": {
+        "folder": "Release Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "NID",
+      "display_name": "Nuggets in Digon (October 09, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "13e79e9fad60c19e751e4f9ab0538d39f1bb54dd",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 37,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T09:09:22Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "TCPMV2",
+      "display_name": "The Cool Peoples Model v2 (October 09, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "19084132cd3956413a0fdfcdc18971a55df5e0ff",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 38,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T08:36:35Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "TCPMV3",
+      "display_name": "The Cool Peoples Model v3 (October 10, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "5eb912c025a2207c7d428deee74ded49e5905527",
+      "environment": "release",
+      "runner": "tinygrad",
+      "index": 39,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T09:04:45Z",
+      "overrides": {
+        "folder": "Release Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "GWMV9",
+      "display_name": "GWM V9 (October 21, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "f2413040a8560c0c17c18353a3c75124a2f09d17",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 40,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T06:30:54Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "CGWM",
+      "display_name": "Cool GWM  (October 24, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "94dd3bd9107cd413ed2418f9e6c0cf805a9ca495",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 41,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T09:44:23Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "NDM",
+      "display_name": "Neurips Driving Model (November 12, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "266b642180f0e9278e1db46ccf8c1a2a8dae4bb3",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 42,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T06:54:21Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "NDMV2",
+      "display_name": "Neurips Driving Model v2 (November 12, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "c00ebef3269415d80800d10d255479e4006bf152",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 43,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:00:24Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "PM",
+      "display_name": "Planplus Model (November 28, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "671ac1084cedc82bca49f82bdd8c27f4d2506190",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 44,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T11:24:23Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "DSM",
+      "display_name": "Dark Souls Model (December 03, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "ba783b9f913de089816598aa367a30499727a0ce",
+      "environment": "master",
+      "runner": "tinygrad",
+      "index": 45,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T05:56:39Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "PLANPLUS",
+      "display_name": "Planplus v2 (December 11, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "50c78a9dd670a305ca898b96245cadbc2ecdc1a6",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 46,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:12:11Z",
+      "overrides": {
+        "folder": "2025 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "DSMV2",
+      "display_name": "Dark Souls Model v2 (December 11, 2025)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "5ff0e48f90d662d8c9d5061adc63e90c198c9b81",
+      "environment": "master",
+      "runner": "tinygrad",
+      "index": 47,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T07:28:34Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "MACROSTI",
+      "display_name": "Macrostiff (January 01, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "d70b13931793bc0e4d8efd36128dd66f227a3f81",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 48,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T08:27:08Z",
+      "overrides": {
+        "folder": "2026 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "WMIV9",
+      "display_name": "WMI V9 (January 07, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "8950897d7e4d2ba2426b2b31cf29f25e87a3d4ba",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 49,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T08:55:26Z",
+      "overrides": {
+        "folder": "2026 World Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "SCM",
+      "display_name": "SC Model (January 08, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "e4a4b4b1adf2d19fedab4d195faa382b061fa754",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 50,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T07:14:21Z",
+      "overrides": {
+        "folder": "2026 World Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "WMIV12",
+      "display_name": "WMI V12 (January 13, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "7e3fd7a63c5a09c3fabe108b1b62bba3cf684878",
+      "environment": "master",
+      "runner": "tinygrad",
+      "index": 51,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T11:52:26Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "C210M",
+      "display_name": "CD210 Model (February 03, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "5b6436a90cf6902b8aaa71c2b6f3d7164d8ae391",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 52,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T06:45:04Z",
+      "overrides": {
+        "folder": "Release Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "OPM",
+      "display_name": "off policy model (February 04, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "d90758cfaecb2cf13d9098c6aade37e68d6034d2",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 53,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T15:15:17Z",
+      "overrides": {
+        "folder": "2026 World Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "OMV2",
+      "display_name": "Off-policy Model v2 (February 20, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "ae34a24c59d85df7efad5fde2b760fb6d0b9dd6e",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 54,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T09:49:02Z",
+      "overrides": {
+        "folder": "2026 World Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "OPMV3",
+      "display_name": "Off Policy Model v3 (February 26, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "7e548dd765873bed301c0a19cfe10c3ca6be2bbe",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 55,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T06:25:13Z",
+      "overrides": {
+        "folder": "2026 World Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "OMV4",
+      "display_name": "Off-Policy Model V4 (February 27, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "25abcc49fce2f6268d8cabf759e31c626edbf584",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 56,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T08:46:09Z",
+      "overrides": {
+        "folder": "2026 World Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "OMV5",
+      "display_name": "Off-Policy Model v5 (March 14, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "b390b98c5a359c293fdc2501af79b19867fcdac4",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 57,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T06:49:42Z",
+      "overrides": {
+        "folder": "2026 World Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "PM",
+      "display_name": "Pop Model (March 20, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "6f71783a8a8faa07ddaeef5bbb6809b4f4f44a15",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 58,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T11:46:44Z",
+      "overrides": {
+        "folder": "2026 World Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "PMV2",
+      "display_name": "Pop Model v2 (March 24, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "62bf6fb072880905a4c490f0f4f4a6b3c23346ec",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 59,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T06:40:20Z",
+      "overrides": {
+        "folder": "2026 World Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "OPM",
+      "display_name": "OP Model (April 01, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "cb327933002bc1a00bf60a3c20af2eb7a5f653e5",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 60,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T08:41:15Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "OPM7",
+      "display_name": "OP Model 7 (April 03, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "052692b25d63c5ddda276b5c2271383b6aff129f",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 61,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T08:50:44Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "OPM8",
+      "display_name": "OP Model 8 (April 07, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "eae2a73e0ac600d7f0342fc4397568e0733fe6e2",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 62,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T06:06:04Z",
+      "overrides": {
+        "folder": "2026 World Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "OPMV10",
+      "display_name": "OP Model v10 (April 17, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "2671624103b9a37c53680dd9110d9a957f61d043",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 63,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T08:02:37Z",
+      "overrides": {
+        "folder": "2026 World Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "OPM10V2",
+      "display_name": "OP Model 10 v2 (April 18, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "bbde5ddb5a0ee35c98a962029355f9a95403a825",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 64,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:33:52Z",
+      "overrides": {
+        "folder": "2026 World Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "OPM10V3",
+      "display_name": "OP Model 10 V3 (April 19, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "7d4c295c27bc3f72727c49ec73b98e45745b588d",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 65,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T11:12:54Z",
+      "overrides": {
+        "folder": "2026 World Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "OPM16D",
+      "display_name": "OP Model 16 Deep (June 03, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "f02d134f40f5e7be22b182af21b438915a47600e",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 66,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:23:45Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "MRLV2",
+      "display_name": "Michael RL V2 (July 18, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "37b38bf738edfb1daa6875255f581e5fc9b0a258",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 67,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:29:03Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "RLM",
+      "display_name": "Rebel Legion Model (July 22, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "2895346746634d7eec0ee749f946c87039948a25",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 68,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T11:30:36Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "GYHUM",
+      "display_name": "Get Your Hopes Up Model (July 25, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "574735edc6e1aafdc2a69395f9a32e7f5cc4b62b",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 69,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T15:25:19Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "RHM",
+      "display_name": "Rebellious Hope Model (July 27, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "93f5aa469a72b7621aef7da7901c100e0113e4d9",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 70,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:50:56Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "RDFM",
+      "display_name": "RDF Model (August 05, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "a95e2c25cae5fbf1afba7628bfb7acc4af59e0cc",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 71,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:40:03Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "RDFMV2",
+      "display_name": "RDF Model V2 (August 11, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "35703097905a122c9f3ddf0d12889b4873d7e2a2",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 72,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:18:41Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "TSFM",
+      "display_name": "Terrible Super Fantastic Model (August 12, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "4d911346cde4e0d2978a625f31679808284cc19d",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 73,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:45:36Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "KV",
+      "display_name": "Kumars Vibe (August 14, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "a992d64eb604af3effb5b6ce948da52507ae9de9",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 74,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T11:41:00Z",
+      "overrides": {
+        "folder": "Custom Merge Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "FP",
+      "display_name": "Falling Phoenix (August 14, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "eff0854aad2a8908a6522382c78af96ce3810668",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 75,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:55:47Z",
+      "overrides": {
+        "folder": "Custom Merge Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "TSFDOM",
+      "display_name": "Terrible Super Fantastic Do Over Model (August 15, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "0394d7284cfc229f772ee4fa73ff724ba8245110",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 76,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T11:36:08Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".1",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "CHEDDAR",
+      "display_name": "Cheddar Model (November 05, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "875a6b7e1e59a76e1c5d9972371564a4feb1deb9",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 77,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-11-05T21:41:12Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "SC",
+      "display_name": "Sharp Cheddar (November 17, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "da491579b8ea8be37c8f14e79beb1d87ead5dbb6",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 78,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-11-17T19:32:51Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "CCM",
+      "display_name": "Crumbly Cheddar Model (November 24, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "8892f177ea11a9e20e5afba4cb88802b161eaf49",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 79,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-11-25T20:17:28Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "SCM",
+      "display_name": "Smoked Cheddar Model (November 24, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "e170f08049b4d91f595a0a11378b0cf030f3afb1",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 80,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-11-25T21:04:39Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "CHRONOS",
+      "display_name": "Chronos (December 02, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "89881bd50b7501f90ebb5b9626b9b1271ed05b3b",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 81,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-03T16:12:16Z",
+      "overrides": {
+        "folder": "sunnypilot Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "C1.1",
+      "display_name": "Chronos 1.1 (December 02, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "cc2fd49db586d9d01ef97d90a0fb98cbe11f92c2",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 82,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-10T20:45:33Z",
+      "overrides": {
+        "folder": "sunnypilot Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "LM",
+      "display_name": "Lebowski Model Big (July 01, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "fa0c6876d3cf070e91e25e5353ceadc68a5b3285",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 83,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T17:00:54Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "TT",
+      "display_name": "Tee Time Big (August 18, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "ff27d6220e2869ede7ee3c83e7893ec06cb75551",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 84,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T19:10:52Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "TTTTFBRL",
+      "display_name": "TTTTFBRLM Big (August 18, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "1d12f404b54dc8c5cadb73669ae27399ba35ba43",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 85,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T18:26:41Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "BM",
+      "display_name": "BMRLNAP Model Big (August 20, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "7e3ff7e914a40ac25399a2caedbce3580fdde6a2",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 86,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T17:54:27Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "IDM",
+      "display_name": "I Desire Model Big (August 21, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "6691f163a4ed8a9c4e2ca95efc29c04478ec0250",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 87,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T19:40:15Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "HBM",
+      "display_name": "Happy Birthday Model Big (August 24, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "db06f5f36caa379e112bafd38423e37b66fa4149",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 88,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T18:10:39Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "BMV2",
+      "display_name": "BMRLNAP Model v2 Big (August 24, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "ba37c02c7c64225b8aec79411d1a8c2f5c1aa343",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 89,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T17:37:33Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "BMV3",
+      "display_name": "BMRLNAP Model v3 Big (August 26, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "47377ac2f726651fc1470eb725cf73418307e5aa",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 90,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T18:42:51Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "SM",
+      "display_name": "Sad Model Big (August 28, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "30de303d5ffb63957f8acbdb256fd4c7d360455a",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 91,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T16:37:52Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "BMV4",
+      "display_name": "BMRLNAP Model v4 Big (August 30, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "f877d7a0ccc3cce943c76e285214c020cd65c899",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 92,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T17:22:39Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "BMV6",
+      "display_name": "BMRLNAP Model v6 Big (September 01, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "9d683c06518c0358fb402f38468a7030700c38ac",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 93,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T19:24:05Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "CTM",
+      "display_name": "Cinque Terre Model Big (September 04, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "68b5f8e48602f4f88041efd7de6c99e97fda454e",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 94,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T16:47:37Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "CTMV2",
+      "display_name": "Cinque Terre Model V2 Big (September 08, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "37bfa1413edcdc2e8844984b83727c33f81d8f46",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 95,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T17:13:02Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "CTV3M",
+      "display_name": "Cinque Terre V3 Model Big (September 17, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "bf3e3631b3f91d92a1020a5e0dd4298b93ff4244",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 96,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T16:28:04Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "MDM",
+      "display_name": "Mountain Dew Model Big (October 10, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "6f4c0faf1f85132734e94aa39c67143f823b9324",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 97,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-14T17:00:01Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "MDMV3",
+      "display_name": "Mountain Dew Model v3 Big (October 14, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "1e219d7785cfb7b7343c7f2366347fc86e7ce5f2",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 98,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-14T20:59:21Z",
+      "overrides": {
+        "folder": "Master Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "TTM",
+      "display_name": "Train Track Model Big (October 16, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "e46b35b0dcce35761ba28ada1a7df6ae36589c30",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 99,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-17T13:31:18Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "FFM",
+      "display_name": "Flip Flop Model Big (October 23, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "35c5406aa5b03c51a6246a1f09ff84464b2a6b96",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 100,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-24T18:35:41Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "LSM",
+      "display_name": "Light Speed Model Big (October 29, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "e4acf619d4eb8b726fc405c264109310ac2951df",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 101,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-29T12:51:19Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "LSMV1.1",
+      "display_name": "Light Speed Model v1.1 Big (October 29, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "c7cbe5de6a9dae4bab032bc5faeb24a248c41f8f",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 102,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-30T08:59:39Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "LS2",
+      "display_name": "Light Speed 2 Big (November 04, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "b92fc4828664f8767bce5e92f1630ed319cbe509",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 103,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-11-05T21:21:11Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "FDM",
+      "display_name": "Fidx Driving Model Big (November 08, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "3471915de772c645d60a563cc3c335b17da1fe0b",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 104,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-11-10T00:33:36Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "FTM",
+      "display_name": "Fairy tale model Big (November 18, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "57a0a395cad83c026405fa460e5e542791d1ffd1",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 105,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-11-19T09:20:12Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "FTMV1.1",
+      "display_name": "Fairy Tale Model v1.1 Big (November 20, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "be5faaedf153f7f1d1303d2b74f20b1b784605aa",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 106,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-11-22T04:42:30Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "ED",
+      "display_name": "ETCW Driving Big (November 21, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "f50b5f1923deb9cd553b91dfac8f52ffa9c3420b",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 107,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-11-22T00:06:36Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "WM",
+      "display_name": "Warthog Model Big (December 02, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "8c01fe6b1f05305c05a6bdb9f5f058d642d5d72e",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 108,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-05T20:30:35Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "BCM",
+      "display_name": "Behavior Conditioning Model Big (December 08, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "cb734f8b17dc5747c104f8de6d675223785e4aef",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 109,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-09T00:19:30Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "SM",
+      "display_name": "Springbock Model Big (December 08, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "2acfece9d7154f096c6ea80fb6a12a2923c0fa50",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 110,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-09T02:23:49Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    },
+    {
+      "short_name": "IM",
+      "display_name": "Impala Model Big (December 08, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "ac0f90ebba3987bd7cfb64c6d902b14d69a14dfe",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 111,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-09T16:41:23Z",
+      "overrides": {
+        "folder": "2026 Deep RL Models",
+        "lat": ".0",
+        "long": ".3"
+      },
+      "models": []
+    }
+  ]
+}
