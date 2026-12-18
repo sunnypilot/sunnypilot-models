@@ -13,11 +13,7 @@
       "minimum_selector_version": "21",
       "generation": "4",
       "build_time": "2026-10-13T06:59:15Z",
-      "overrides": {
-        "folder": "Legacy Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Legacy Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -31,11 +27,7 @@
       "index": 1,
       "minimum_selector_version": "21",
       "generation": "3",
-      "overrides": {
-        "folder": "Legacy Models",
-        "lat": ".0",
-        "long": ".0"
-      },
+      "overrides": { "folder": "Legacy Models", "lat": ".0", "long": ".0" },
       "models": [],
       "build_time": "2026-10-13T06:10:56Z"
     },
@@ -50,11 +42,7 @@
       "index": 2,
       "minimum_selector_version": "21",
       "generation": "3",
-      "overrides": {
-        "folder": "Legacy Models",
-        "lat": ".0",
-        "long": ".0"
-      },
+      "overrides": { "folder": "Legacy Models", "lat": ".0", "long": ".0" },
       "models": [],
       "build_time": "2026-10-13T07:33:28Z"
     },
@@ -69,11 +57,7 @@
       "index": 3,
       "minimum_selector_version": "21",
       "generation": "3",
-      "overrides": {
-        "folder": "Legacy Models",
-        "lat": ".0",
-        "long": ".0"
-      },
+      "overrides": { "folder": "Legacy Models", "lat": ".0", "long": ".0" },
       "models": [],
       "build_time": "2026-10-13T10:06:18Z"
     },
@@ -88,11 +72,7 @@
       "index": 4,
       "minimum_selector_version": "21",
       "generation": "4",
-      "overrides": {
-        "folder": "Legacy Models",
-        "lat": ".0",
-        "long": ".0"
-      },
+      "overrides": { "folder": "Legacy Models", "lat": ".0", "long": ".0" },
       "models": [],
       "build_time": "2026-10-13T11:01:34Z"
     },
@@ -107,11 +87,7 @@
       "index": 5,
       "minimum_selector_version": "21",
       "generation": "4",
-      "overrides": {
-        "folder": "Legacy Models",
-        "lat": ".0",
-        "long": ".0"
-      },
+      "overrides": { "folder": "Legacy Models", "lat": ".0", "long": ".0" },
       "models": [],
       "build_time": "2026-10-13T09:39:40Z"
     },
@@ -126,11 +102,7 @@
       "index": 6,
       "minimum_selector_version": "21",
       "generation": "5",
-      "overrides": {
-        "folder": "Legacy Models",
-        "lat": ".0",
-        "long": ".0"
-      },
+      "overrides": { "folder": "Legacy Models", "lat": ".0", "long": ".0" },
       "models": [],
       "build_time": "2026-10-13T05:47:09Z"
     },
@@ -146,11 +118,7 @@
       "minimum_selector_version": "21",
       "generation": "10",
       "build_time": "2026-10-13T07:38:07Z",
-      "overrides": {
-        "folder": "Release Models",
-        "lat": ".0",
-        "long": ".0"
-      },
+      "overrides": { "folder": "Release Models", "lat": ".0", "long": ".0" },
       "models": []
     },
     {
@@ -165,11 +133,7 @@
       "minimum_selector_version": "21",
       "generation": "11",
       "build_time": "2026-10-13T06:01:23Z",
-      "overrides": {
-        "folder": "Custom Merge Models",
-        "lat": ".2",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Custom Merge Models", "lat": ".2", "long": ".3" },
       "models": []
     },
     {
@@ -184,11 +148,7 @@
       "minimum_selector_version": "21",
       "generation": "11",
       "build_time": "2026-10-13T09:29:08Z",
-      "overrides": {
-        "folder": "2025 Pre World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 Pre World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -203,11 +163,7 @@
       "minimum_selector_version": "21",
       "generation": "11",
       "build_time": "2026-10-13T09:24:21Z",
-      "overrides": {
-        "folder": "2025 Pre World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 Pre World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -222,11 +178,7 @@
       "minimum_selector_version": "21",
       "generation": "10",
       "build_time": "2026-10-13T07:57:55Z",
-      "overrides": {
-        "folder": "2025 Pre World Models",
-        "lat": ".0",
-        "long": ".0"
-      },
+      "overrides": { "folder": "2025 Pre World Models", "lat": ".0", "long": ".0" },
       "models": []
     },
     {
@@ -241,11 +193,7 @@
       "minimum_selector_version": "21",
       "generation": "10",
       "build_time": "2026-10-13T06:15:33Z",
-      "overrides": {
-        "folder": "2025 Pre World Models",
-        "lat": ".0",
-        "long": ".0"
-      },
+      "overrides": { "folder": "2025 Pre World Models", "lat": ".0", "long": ".0" },
       "models": []
     },
     {
@@ -260,11 +208,7 @@
       "minimum_selector_version": "21",
       "generation": "10",
       "build_time": "2026-10-13T08:22:26Z",
-      "overrides": {
-        "folder": "2025 Pre World Models",
-        "lat": ".0",
-        "long": ".0"
-      },
+      "overrides": { "folder": "2025 Pre World Models", "lat": ".0", "long": ".0" },
       "models": []
     },
     {
@@ -279,11 +223,7 @@
       "minimum_selector_version": "21",
       "generation": "11",
       "build_time": "2026-10-13T07:53:15Z",
-      "overrides": {
-        "folder": "2025 Pre World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 Pre World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -298,11 +238,7 @@
       "minimum_selector_version": "21",
       "generation": "11",
       "build_time": "2026-10-13T15:20:05Z",
-      "overrides": {
-        "folder": "2025 Pre World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 Pre World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -317,11 +253,7 @@
       "minimum_selector_version": "21",
       "generation": "11",
       "build_time": "2026-10-13T07:19:06Z",
-      "overrides": {
-        "folder": "2025 Pre World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 Pre World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -336,11 +268,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T05:42:17Z",
-      "overrides": {
-        "folder": "2025 Pre World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 Pre World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -355,11 +283,7 @@
       "minimum_selector_version": "21",
       "generation": "11",
       "build_time": "2026-10-13T07:23:53Z",
-      "overrides": {
-        "folder": "2025 Pre World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 Pre World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -374,11 +298,7 @@
       "minimum_selector_version": "21",
       "generation": "11",
       "build_time": "2026-10-13T06:35:39Z",
-      "overrides": {
-        "folder": "2025 Pre World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 Pre World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -393,11 +313,7 @@
       "minimum_selector_version": "21",
       "generation": "11",
       "build_time": "2026-10-13T07:08:37Z",
-      "overrides": {
-        "folder": "2025 Pre World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 Pre World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -412,11 +328,7 @@
       "minimum_selector_version": "21",
       "generation": "11",
       "build_time": "2026-10-13T08:31:52Z",
-      "overrides": {
-        "folder": "2025 Pre World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 Pre World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -431,11 +343,7 @@
       "minimum_selector_version": "21",
       "generation": "11",
       "build_time": "2026-10-13T07:47:28Z",
-      "overrides": {
-        "folder": "Release Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Release Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -450,11 +358,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T05:51:56Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -469,11 +373,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T09:33:51Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -488,11 +388,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T08:17:46Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -507,11 +403,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T07:03:53Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -526,11 +418,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T07:42:42Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -545,11 +433,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T11:07:12Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -564,11 +448,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T09:00:04Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -583,11 +463,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T09:54:38Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -602,11 +478,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T11:18:30Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -621,11 +493,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T06:20:18Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -640,11 +508,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T09:18:35Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -659,11 +523,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T08:07:22Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -678,11 +538,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T09:13:57Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -697,11 +553,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T08:12:00Z",
-      "overrides": {
-        "folder": "Release Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Release Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -716,11 +568,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T09:09:22Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -735,11 +583,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T08:36:35Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -754,11 +598,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T09:04:45Z",
-      "overrides": {
-        "folder": "Release Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Release Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -773,11 +613,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T06:30:54Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -792,11 +628,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T09:44:23Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -811,11 +643,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T06:54:21Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -830,11 +658,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T10:00:24Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -849,11 +673,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T11:24:23Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -868,11 +688,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T05:56:39Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -887,11 +703,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T10:12:11Z",
-      "overrides": {
-        "folder": "2025 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2025 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -906,11 +718,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T07:28:34Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -925,11 +733,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T08:27:08Z",
-      "overrides": {
-        "folder": "2026 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -944,11 +748,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T08:55:26Z",
-      "overrides": {
-        "folder": "2026 World Models",
-        "lat": ".1",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 World Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -963,11 +763,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T07:14:21Z",
-      "overrides": {
-        "folder": "2026 World Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 World Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -982,11 +778,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T11:52:26Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1001,11 +793,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T06:45:04Z",
-      "overrides": {
-        "folder": "Release Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Release Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1020,11 +808,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T15:15:17Z",
-      "overrides": {
-        "folder": "2026 World Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 World Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1039,11 +823,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T09:49:02Z",
-      "overrides": {
-        "folder": "2026 World Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 World Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1058,11 +838,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T06:25:13Z",
-      "overrides": {
-        "folder": "2026 World Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 World Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1077,11 +853,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T08:46:09Z",
-      "overrides": {
-        "folder": "2026 World Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 World Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1096,11 +868,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T06:49:42Z",
-      "overrides": {
-        "folder": "2026 World Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 World Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1115,11 +883,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T11:46:44Z",
-      "overrides": {
-        "folder": "2026 World Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 World Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1134,11 +898,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T06:40:20Z",
-      "overrides": {
-        "folder": "2026 World Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 World Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1153,11 +913,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T08:41:15Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1172,11 +928,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T08:50:44Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1191,11 +943,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T06:06:04Z",
-      "overrides": {
-        "folder": "2026 World Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 World Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1210,11 +958,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T08:02:37Z",
-      "overrides": {
-        "folder": "2026 World Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 World Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1229,11 +973,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T10:33:52Z",
-      "overrides": {
-        "folder": "2026 World Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 World Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1248,11 +988,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T11:12:54Z",
-      "overrides": {
-        "folder": "2026 World Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 World Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1267,315 +1003,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T10:23:45Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".1",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "MRLV2",
-      "display_name": "Michael RL V2 (July 18, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "37b38bf738edfb1daa6875255f581e5fc9b0a258",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 67,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-10-13T10:29:03Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".1",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "RLM",
-      "display_name": "Rebel Legion Model (July 22, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "2895346746634d7eec0ee749f946c87039948a25",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 68,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-10-13T11:30:36Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".1",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "GYHUM",
-      "display_name": "Get Your Hopes Up Model (July 25, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "574735edc6e1aafdc2a69395f9a32e7f5cc4b62b",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 69,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-10-13T15:25:19Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".1",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "RHM",
-      "display_name": "Rebellious Hope Model (July 27, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "93f5aa469a72b7621aef7da7901c100e0113e4d9",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 70,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-10-13T10:50:56Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".1",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "RDFM",
-      "display_name": "RDF Model (August 05, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "a95e2c25cae5fbf1afba7628bfb7acc4af59e0cc",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 71,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-10-13T10:40:03Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".1",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "RDFMV2",
-      "display_name": "RDF Model V2 (August 11, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "35703097905a122c9f3ddf0d12889b4873d7e2a2",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 72,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-10-13T10:18:41Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".1",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "TSFM",
-      "display_name": "Terrible Super Fantastic Model (August 12, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "4d911346cde4e0d2978a625f31679808284cc19d",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 73,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-10-13T10:45:36Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".1",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "KV",
-      "display_name": "Kumars Vibe (August 14, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "a992d64eb604af3effb5b6ce948da52507ae9de9",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 74,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-10-13T11:41:00Z",
-      "overrides": {
-        "folder": "Custom Merge Models",
-        "lat": ".1",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "FP",
-      "display_name": "Falling Phoenix (August 14, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "eff0854aad2a8908a6522382c78af96ce3810668",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 75,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-10-13T10:55:47Z",
-      "overrides": {
-        "folder": "Custom Merge Models",
-        "lat": ".1",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "TSFDOM",
-      "display_name": "Terrible Super Fantastic Do Over Model (August 15, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "0394d7284cfc229f772ee4fa73ff724ba8245110",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 76,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-10-13T11:36:08Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".1",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "CHEDDAR",
-      "display_name": "Cheddar Model (November 05, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "875a6b7e1e59a76e1c5d9972371564a4feb1deb9",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 77,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-11-05T21:41:12Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "SC",
-      "display_name": "Sharp Cheddar (November 17, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "da491579b8ea8be37c8f14e79beb1d87ead5dbb6",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 78,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-11-17T19:32:51Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "CCM",
-      "display_name": "Crumbly Cheddar Model (November 24, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "8892f177ea11a9e20e5afba4cb88802b161eaf49",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 79,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-11-25T20:17:28Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "SCM",
-      "display_name": "Smoked Cheddar Model (November 24, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "e170f08049b4d91f595a0a11378b0cf030f3afb1",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 80,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-11-25T21:04:39Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".0",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "CHRONOS",
-      "display_name": "Chronos (December 02, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "89881bd50b7501f90ebb5b9626b9b1271ed05b3b",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 81,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-12-03T16:12:16Z",
-      "overrides": {
-        "folder": "sunnypilot Models",
-        "lat": ".0",
-        "long": ".3"
-      },
-      "models": []
-    },
-    {
-      "short_name": "C1.1",
-      "display_name": "Chronos 1.1 (December 02, 2026)",
-      "is_20hz": true,
-      "is_big": false,
-      "ref": "cc2fd49db586d9d01ef97d90a0fb98cbe11f92c2",
-      "environment": "development",
-      "runner": "tinygrad",
-      "index": 82,
-      "minimum_selector_version": "21",
-      "generation": "12",
-      "build_time": "2026-12-10T20:45:33Z",
-      "overrides": {
-        "folder": "sunnypilot Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -1586,15 +1014,161 @@
       "ref": "fa0c6876d3cf070e91e25e5353ceadc68a5b3285",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 83,
+      "index": 67,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T17:00:54Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".0", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "MRLV2",
+      "display_name": "Michael RL V2 (July 18, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "37b38bf738edfb1daa6875255f581e5fc9b0a258",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 68,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:29:03Z",
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".1", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "RLM",
+      "display_name": "Rebel Legion Model (July 22, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "2895346746634d7eec0ee749f946c87039948a25",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 69,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T11:30:36Z",
+      "overrides": { "folder": "Master Models", "lat": ".1", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "GYHUM",
+      "display_name": "Get Your Hopes Up Model (July 25, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "574735edc6e1aafdc2a69395f9a32e7f5cc4b62b",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 70,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T15:25:19Z",
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".1", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "RHM",
+      "display_name": "Rebellious Hope Model (July 27, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "93f5aa469a72b7621aef7da7901c100e0113e4d9",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 71,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:50:56Z",
+      "overrides": { "folder": "Master Models", "lat": ".1", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "RDFM",
+      "display_name": "RDF Model (August 05, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "a95e2c25cae5fbf1afba7628bfb7acc4af59e0cc",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 72,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:40:03Z",
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".1", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "RDFMV2",
+      "display_name": "RDF Model V2 (August 11, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "35703097905a122c9f3ddf0d12889b4873d7e2a2",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 73,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:18:41Z",
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".1", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "TSFM",
+      "display_name": "Terrible Super Fantastic Model (August 12, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "4d911346cde4e0d2978a625f31679808284cc19d",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 74,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:45:36Z",
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".1", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "KV",
+      "display_name": "Kumars Vibe (August 14, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "a992d64eb604af3effb5b6ce948da52507ae9de9",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 75,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T11:41:00Z",
+      "overrides": { "folder": "Custom Merge Models", "lat": ".1", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "FP",
+      "display_name": "Falling Phoenix (August 14, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "eff0854aad2a8908a6522382c78af96ce3810668",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 76,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T10:55:47Z",
+      "overrides": { "folder": "Custom Merge Models", "lat": ".1", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "TSFDOM",
+      "display_name": "Terrible Super Fantastic Do Over Model (August 15, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "0394d7284cfc229f772ee4fa73ff724ba8245110",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 77,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-10-13T11:36:08Z",
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".1", "long": ".3" },
       "models": []
     },
     {
@@ -1605,15 +1179,11 @@
       "ref": "ff27d6220e2869ede7ee3c83e7893ec06cb75551",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 84,
+      "index": 78,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T19:10:52Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1624,15 +1194,11 @@
       "ref": "1d12f404b54dc8c5cadb73669ae27399ba35ba43",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 85,
+      "index": 79,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T18:26:41Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1643,15 +1209,11 @@
       "ref": "7e3ff7e914a40ac25399a2caedbce3580fdde6a2",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 86,
+      "index": 80,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T17:54:27Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1662,15 +1224,11 @@
       "ref": "6691f163a4ed8a9c4e2ca95efc29c04478ec0250",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 87,
+      "index": 81,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T19:40:15Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1681,15 +1239,11 @@
       "ref": "db06f5f36caa379e112bafd38423e37b66fa4149",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 88,
+      "index": 82,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T18:10:39Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1700,15 +1254,11 @@
       "ref": "ba37c02c7c64225b8aec79411d1a8c2f5c1aa343",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 89,
+      "index": 83,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T17:37:33Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1719,15 +1269,11 @@
       "ref": "47377ac2f726651fc1470eb725cf73418307e5aa",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 90,
+      "index": 84,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T18:42:51Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1738,15 +1284,11 @@
       "ref": "30de303d5ffb63957f8acbdb256fd4c7d360455a",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 91,
+      "index": 85,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T16:37:52Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1757,15 +1299,11 @@
       "ref": "f877d7a0ccc3cce943c76e285214c020cd65c899",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 92,
+      "index": 86,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T17:22:39Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1776,15 +1314,11 @@
       "ref": "9d683c06518c0358fb402f38468a7030700c38ac",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 93,
+      "index": 87,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T19:24:05Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1795,15 +1329,11 @@
       "ref": "68b5f8e48602f4f88041efd7de6c99e97fda454e",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 94,
+      "index": 88,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T16:47:37Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1814,15 +1344,11 @@
       "ref": "37bfa1413edcdc2e8844984b83727c33f81d8f46",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 95,
+      "index": 89,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T17:13:02Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1833,15 +1359,11 @@
       "ref": "bf3e3631b3f91d92a1020a5e0dd4298b93ff4244",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 96,
+      "index": 90,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-13T16:28:04Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1852,15 +1374,11 @@
       "ref": "6f4c0faf1f85132734e94aa39c67143f823b9324",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 97,
+      "index": 91,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-14T17:00:01Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1871,15 +1389,11 @@
       "ref": "1e219d7785cfb7b7343c7f2366347fc86e7ce5f2",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 98,
+      "index": 92,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-14T20:59:21Z",
-      "overrides": {
-        "folder": "Master Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "Master Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1890,15 +1404,11 @@
       "ref": "e46b35b0dcce35761ba28ada1a7df6ae36589c30",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 99,
+      "index": 93,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-17T13:31:18Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1909,15 +1419,11 @@
       "ref": "35c5406aa5b03c51a6246a1f09ff84464b2a6b96",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 100,
+      "index": 94,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-24T18:35:41Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1928,15 +1434,11 @@
       "ref": "e4acf619d4eb8b726fc405c264109310ac2951df",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 101,
+      "index": 95,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-29T12:51:19Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1947,15 +1449,11 @@
       "ref": "c7cbe5de6a9dae4bab032bc5faeb24a248c41f8f",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 102,
+      "index": 96,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-10-30T08:59:39Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1966,15 +1464,26 @@
       "ref": "b92fc4828664f8767bce5e92f1630ed319cbe509",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 103,
+      "index": 97,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-11-05T21:21:11Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "CHEDDAR",
+      "display_name": "Cheddar Model (November 05, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "875a6b7e1e59a76e1c5d9972371564a4feb1deb9",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 98,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-11-05T21:41:12Z",
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -1985,15 +1494,26 @@
       "ref": "3471915de772c645d60a563cc3c335b17da1fe0b",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 104,
+      "index": 99,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-11-10T00:33:36Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "SC",
+      "display_name": "Sharp Cheddar (November 17, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "da491579b8ea8be37c8f14e79beb1d87ead5dbb6",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 100,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-11-17T19:32:51Z",
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -2004,15 +1524,11 @@
       "ref": "57a0a395cad83c026405fa460e5e542791d1ffd1",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 105,
+      "index": 101,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-11-19T09:20:12Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -2023,15 +1539,11 @@
       "ref": "be5faaedf153f7f1d1303d2b74f20b1b784605aa",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 106,
+      "index": 102,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-11-22T04:42:30Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -2042,15 +1554,71 @@
       "ref": "f50b5f1923deb9cd553b91dfac8f52ffa9c3420b",
       "environment": "development",
       "runner": "tinygrad",
-      "index": 107,
+      "index": 103,
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-11-22T00:06:36Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "CCM",
+      "display_name": "Crumbly Cheddar Model (November 24, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "8892f177ea11a9e20e5afba4cb88802b161eaf49",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 104,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-11-25T20:17:28Z",
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "SCM",
+      "display_name": "Smoked Cheddar Model (November 24, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "e170f08049b4d91f595a0a11378b0cf030f3afb1",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 105,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-11-25T21:04:39Z",
+      "overrides": { "folder": "Master Models", "lat": ".0", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "CHRONOS",
+      "display_name": "Chronos (December 02, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "89881bd50b7501f90ebb5b9626b9b1271ed05b3b",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 106,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-03T16:12:16Z",
+      "overrides": { "folder": "sunnypilot Models", "lat": ".0", "long": ".3" },
+      "models": []
+    },
+    {
+      "short_name": "C1.1",
+      "display_name": "Chronos 1.1 (December 02, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "cc2fd49db586d9d01ef97d90a0fb98cbe11f92c2",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 107,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-10T20:45:33Z",
+      "overrides": { "folder": "sunnypilot Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -2065,11 +1633,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-12-05T20:30:35Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -2084,11 +1648,7 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-12-09T00:19:30Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
@@ -2103,15 +1663,11 @@
       "minimum_selector_version": "21",
       "generation": "12",
       "build_time": "2026-12-09T02:23:49Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
       "models": []
     },
     {
-      "short_name": "IM",
+      "short_name": "IMB",
       "display_name": "Impala Model Big (December 08, 2026)",
       "is_20hz": true,
       "is_big": true,
@@ -2121,13 +1677,20 @@
       "index": 111,
       "minimum_selector_version": "21",
       "generation": "12",
-      "build_time": "2026-12-09T16:41:23Z",
-      "overrides": {
-        "folder": "2026 Deep RL Models",
-        "lat": ".0",
-        "long": ".3"
-      },
-      "models": []
+      "build_time": "2026-12-18T02:40:15Z",
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_impala_model_big_december_08_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled50/model-Impala%20Model%20Big%20%28December%2008%2C%202026%29-944/driving_impala_model_big_december_08_2026_tinygrad.pkl",
+              "sha256": "bbb85e3d0201a8f9e94d9d87e5fc592721152ba867f05c5e92a59916e9d562ec"
+            }
+          }
+        }
+      ]
     }
   ]
 }
