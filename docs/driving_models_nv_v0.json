@@ -1547,7 +1547,7 @@
       "models": []
     },
     {
-      "short_name": "ED",
+      "short_name": "EDB",
       "display_name": "ETCW Driving Big (November 21, 2026)",
       "is_20hz": true,
       "is_big": true,
@@ -1557,9 +1557,20 @@
       "index": 103,
       "minimum_selector_version": "21",
       "generation": "12",
-      "build_time": "2026-11-22T00:06:36Z",
+      "build_time": "2026-12-18T03:39:45Z",
       "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
-      "models": []
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_etcw_driving_big_november_21_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled50/model-ETCW%20Driving%20Big%20%28November%2021%2C%202026%29-948/driving_etcw_driving_big_november_21_2026_tinygrad.pkl",
+              "sha256": "09355f2c6cabf64c7495009c3226df60a7b27f5e87840926f08e7aed37acc7c7"
+            }
+          }
+        }
+      ]
     },
     {
       "short_name": "CCM",
