@@ -2262,6 +2262,32 @@
           }
         }
       ]
+    },
+    {
+      "short_name": "DND",
+      "display_name": "Do not drive (December 25, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "4a754b13366179d1a0da9b102664c07029599f59",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 87,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-25T19:11:51Z",
+      "overrides": { "folder": "Experiment", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_do_not_drive_december_25_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Do%20not%20drive%20%28December%2025%2C%202026%29-953/driving_do_not_drive_december_25_2026_tinygrad.pkl",
+              "sha256": "ab05d685d54f8a45b59f475341264efddfb9c73688226b0d0cdeb64e5e9cfc97"
+            }
+          }
+        }
+      ]
     }
   ]
 }
