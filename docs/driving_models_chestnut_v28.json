@@ -832,6 +832,32 @@
           }
         }
       ]
+    },
+    {
+      "short_name": "ADMV1.4",
+      "display_name": "Ass Driving Model v1.4 (December 27, 2026)",
+      "is_20hz": true,
+      "is_big": true,
+      "ref": "3a4fd164041e304aaac6b4254f125b3f0dab6e3d",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 32,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-28T20:38:31Z",
+      "overrides": { "folder": "2026 Deep RL Models", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_ass_driving_model_v1_4_december_27_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Ass%20Driving%20Model%20v1.4%20%28December%2027%2C%202026%29-955/driving_ass_driving_model_v1_4_december_27_2026_tinygrad.pkl",
+              "sha256": "574d846bbcc2bdb503c8bf8b1f45b7283ebc3d914eba1059e1659bc90a461044"
+            }
+          }
+        }
+      ]
     }
   ]
 }
