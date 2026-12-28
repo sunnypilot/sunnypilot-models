@@ -2288,6 +2288,32 @@
           }
         }
       ]
+    },
+    {
+      "short_name": "DNDV1",
+      "display_name": "Do Not Drive v1 (December 27, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "a6db4abda5210bc58f26de05f2763186888c61d2",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 88,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-28T06:25:07Z",
+      "overrides": { "folder": "Tests", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_do_not_drive_v1_december_27_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Do%20Not%20Drive%20v1%20%28December%2027%2C%202026%29-954/driving_do_not_drive_v1_december_27_2026_tinygrad.pkl",
+              "sha256": "bcfe6a0edb689f6215ed4f8ac60f7131efcf8d538a33d2f2a972b886b56823c4"
+            }
+          }
+        }
+      ]
     }
   ]
 }
