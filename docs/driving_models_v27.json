@@ -2056,8 +2056,8 @@
       ]
     },
     {
-      "short_name": "CCM",
-      "display_name": "Crumbly Cheddar Model (November 24, 2026)",
+      "short_name": "SCARAB",
+      "display_name": "Scarab (Crumbly Cheddar) Model (November 24, 2026)",
       "is_20hz": true,
       "is_big": false,
       "ref": "8892f177ea11a9e20e5afba4cb88802b161eaf49",
