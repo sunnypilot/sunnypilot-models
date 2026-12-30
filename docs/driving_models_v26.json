@@ -2340,6 +2340,32 @@
           }
         }
       ]
+    },
+    {
+      "short_name": "SNRY",
+      "display_name": "Supervised no rl yet (December 29, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "35aa6de6785471419b76f8e04e27b7f8223a892e",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 90,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-30T18:47:13Z",
+      "overrides": { "folder": "SNRY Models", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_supervised_no_rl_yet_december_29_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Supervised%20no%20rl%20yet%20%28December%2029%2C%202026%29-958/driving_supervised_no_rl_yet_december_29_2026_tinygrad.pkl",
+              "sha256": "ebe2927d727a42677396f41e17bf2b60999bedf4001c76ad21e2a0d4618d7714"
+            }
+          }
+        }
+      ]
     }
   ]
 }
