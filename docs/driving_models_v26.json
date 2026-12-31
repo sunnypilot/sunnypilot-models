@@ -2366,6 +2366,32 @@
           }
         }
       ]
+    },
+    {
+      "short_name": "SDM",
+      "display_name": "Supervised driving Model (December 31, 2026)",
+      "is_20hz": true,
+      "is_big": false,
+      "ref": "4b9461c698b3ce4dc824ab4c5cae1c6cd4d5b4c1",
+      "environment": "development",
+      "runner": "tinygrad",
+      "index": 91,
+      "minimum_selector_version": "21",
+      "generation": "12",
+      "build_time": "2026-12-31T18:40:56Z",
+      "overrides": { "folder": "sunnypilot Models", "lat": ".0", "long": ".3" },
+      "models": [
+        {
+          "type": "chunked",
+          "artifact": {
+            "file_name": "driving_supervised_driving_model_december_31_2026_tinygrad.pkl",
+            "download_uri": {
+              "url": "https://huggingface.co/datasets/sunnypilot/sunnypilot_models_v1/resolve/main/models/recompiled1/model-Supervised%20driving%20Model%20%28December%2031%2C%202026%29-959/driving_supervised_driving_model_december_31_2026_tinygrad.pkl",
+              "sha256": "5a8dd50fd89bf31cca6d17d939a42b990ffa078ec007bc63598969c8385f8248"
+            }
+          }
+        }
+      ]
     }
   ]
 }
